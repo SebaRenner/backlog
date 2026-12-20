@@ -15,8 +15,8 @@
     "db:login": "supabase login",
     "db:link": "supabase link",
     "db:new": "supabase migration new",
-    "db:push": "supabase db push",
-    "db:reset": "supabase db reset --linked",
+    "db:push": "supabase db push --remote",
+    "db:reset": "supabase db reset --remote",
     "fn:deploy": "supabase functions deploy backlog-api"
   },
   "private": true,
