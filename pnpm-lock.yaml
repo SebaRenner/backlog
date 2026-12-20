@@ -224,7 +224,7 @@ importers:
     devDependencies:
       '@angular/build':
         specifier: 22.3.2
-        version: 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(postcss@8.5.33)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@5.1.2(jsdom@31.3.0(@noble/hashes@1.8.0))(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2)))
+        version: 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(postcss@8.5.33)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@5.1.2(jsdom@31.3.0)(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2)))
       '@angular/cli':
         specifier: 22.3.2
         version: 22.3.2(chokidar@6.0.0)
@@ -233,7 +233,7 @@ importers:
         version: 22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3)
       jsdom:
         specifier: 31.3.0
-        version: 31.3.0(@noble/hashes@1.8.0)
+        version: 31.3.0
       oxfmt:
         specifier: 0.83.0
         version: 0.83.0
@@ -241,14 +241,14 @@ importers:
         specifier: 1.98.0
         version: 1.98.0
       supabase:
-        specifier: 2.109.0
-        version: 2.109.0
+        specifier: 3.7.0
+        version: 3.7.0
       typescript:
         specifier: 6.0.3
         version: 6.0.3
       vitest:
         specifier: 5.1.2
-        version: 5.1.2(jsdom@31.3.0(@noble/hashes@1.8.0))(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2))
+        version: 5.1.2(jsdom@31.3.0)(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2))
 
 packages:
 
@@ -473,12 +473,6 @@ packages:
 
   '@bufbuild/protobuf@2.17.0':
     resolution: {integrity: sha512-hcPkSz6D7MiTU/5VBBhK+kxaYDoOdQ6yJRFJ3kS8Nydp+VZXfg1vrpABKPNod8bXMufsVCmiUJVIKFzCzta4uw==}
-
-  '@ecies/ciphers@0.2.6':
-    resolution: {integrity: sha512-patgsRPKGkhhoBjETV4XxD0En4ui5fbX0hzayqI3M8tvNMGUoUvmyYAIWwlxBc1KX5cturfqByYdj5bYGRpN9g==}
-    engines: {bun: '>=1', deno: '>=2.7.10', node: '>=16'}
-    peerDependencies:
-      '@noble/ciphers': ^1.0.0
 
   '@emnapi/core@2.0.0-alpha.6':
     resolution: {integrity: sha512-MNVvMV7WtEJMgqaWJMvCyupK7Oi8sZctUIgPRZTsiS3cVvefk8DXPflOU3MSBddtj/rrYHygpYgpHDgwXnI3+w==}
@@ -1028,18 +1022,6 @@ packages:
     peerDependenciesMeta:
       rxjs:
         optional: true
-
-  '@noble/ciphers@1.3.0':
-    resolution: {integrity: sha512-2I0gnIVPtfnMw9ee9h1dJG7tp81+8Ob3OJb3Mv37rx5L40/b0i7djjCVvGOVqc9AEIQyvyu1i6ypKdFw8R8gQw==}
-    engines: {node: ^14.21.3 || >=16}
-
-  '@noble/curves@1.9.7':
-    resolution: {integrity: sha512-gbKGcRUYIjA3/zCCNaWDciTMFI0dCkvou3TL8Zmy5Nc7sJ47a0jtOeZoTaMxkuqRo9cRhjOdZJXegxYE5FN/xw==}
-    engines: {node: ^14.21.3 || >=16}
-
-  '@noble/hashes@1.8.0':
-    resolution: {integrity: sha512-jCs9ldd7NwzpgXDIf6P3+NrHh9/sD6CQdxHyjQI+h/6rDNo88ypBxxz45UDuZHz9r3tNz7N/VInSVoVdtXEI4A==}
-    engines: {node: ^14.21.3 || >=16}
 
   '@oxc-parser/binding-android-arm-eabi@0.158.0':
     resolution: {integrity: sha512-eZ4sHtg/u9mzPaRPWXZ7MmJ3tSFYPDCoDrnAJEXBOIQfdAy0TnzlaJx7nq0HZwE8DkYLQg6GqGZlcjaJrnijKg==}
@@ -1718,47 +1700,47 @@ packages:
     resolution: {integrity: sha512-Mi288WCTp6wxMFCOu/UgzgHEXODjdl2uVTLqK11eanzGZaldU3RyP8Am+ZbNuVzFP+5+iOvppxzv7N5Ym84xTg==}
     engines: {node: '>=22.0.0'}
 
-  '@supabase/cli-darwin-arm64@2.109.0':
-    resolution: {integrity: sha512-NPDZ8JK6eu205l1wJgVrV5rhIKW4kecrtrdkPpbWjZ7B9AC/VU0hCPWFaiU1CKbjW6NvUM223YIDWx+OH4JWhg==}
+  '@supabase/cli-darwin-arm64@3.7.0':
+    resolution: {integrity: sha512-uAwr40Op8kSeyNGWTHjfWJhBQhvTXmMnprSMuXFhUFuanxbp7mOY/Fvd4zvQP8lrBOPOfEUHKrYX/8Yf3GI7Mw==}
     cpu: [arm64]
     os: [darwin]
 
-  '@supabase/cli-darwin-x64@2.109.0':
-    resolution: {integrity: sha512-lpGHp1PFDU+CPd4fOFwrIi2urGzl+OI3W8/RIpFiyQjgOcmHvPyYoIacrmzKeGPesj6MfKFZKcPVzPuYoFoF5g==}
+  '@supabase/cli-darwin-x64@3.7.0':
+    resolution: {integrity: sha512-vKx5iKVAANmbc5fx6MityVsHd954cMg0RTTgelEuY9u6jSfW2J8AfPL8PK7EcJ7ImmkcSEusUdcjY5JySyhVxg==}
     cpu: [x64]
     os: [darwin]
 
-  '@supabase/cli-linux-arm64-musl@2.109.0':
-    resolution: {integrity: sha512-IgMEzQ17O65A/gymdvTG7bBWAf7jlGm7uUxETkS0z5JjuwSOi1k/H4AQNPWyM99lm4tUAroGlKTcXe/W/Hl0WA==}
+  '@supabase/cli-linux-arm64-musl@3.7.0':
+    resolution: {integrity: sha512-SNytu6AROjviLFip/j/u7roFRVcwrgOYWPjl/9jyQ/xqZJOD0eshsYZfM4ua5ZE4QMPc+AAb3/hmxmTe2zdz+w==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@supabase/cli-linux-arm64@2.109.0':
-    resolution: {integrity: sha512-XJgYqsuDrGM1q/VKN1hmi7/0Pi8Dw3psD8XuKnqm/aYWKU+W26Cl5GtDZXUDRTVzRO8+syIje3Xxg6GTx85nzw==}
+  '@supabase/cli-linux-arm64@3.7.0':
+    resolution: {integrity: sha512-REBo5XEveNbu9Z2ZR7Uv5eYrTq5oU2QPOIAlfvnrdld1ZOYH+ncsBiEvtrvvnIgtBJnznzzYa2thc4rJKFyWNQ==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
 
-  '@supabase/cli-linux-x64-musl@2.109.0':
-    resolution: {integrity: sha512-K7aqZlVwxSkUAQjimBU4dy6vQvFiOH6a1Lh3xGqT5f20R6GzBi+tX6Zd+pkouNKre2F2cijfv/LZTF0Q7BbHDA==}
+  '@supabase/cli-linux-x64-musl@3.7.0':
+    resolution: {integrity: sha512-13a67lG59/0+yreBo2+AINbXTnpMiyiV0lPCFH7o1bgN6QkrPkRFFaAmJZGk2gCVgnZ1v7weYhsD3y06Olo5Fw==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@supabase/cli-linux-x64@2.109.0':
-    resolution: {integrity: sha512-newPlk/lDzbsnJVineYZ/qmrU0e8SU66WCZu6ti8CGKhsWBQJHauSM0W8V4E3csyIsaxZ8PXfPkUzKcWqO66jg==}
+  '@supabase/cli-linux-x64@3.7.0':
+    resolution: {integrity: sha512-E1TlCcdjqyqdF4PFDQXKrfIat9TG/0/d+D7MYmiZE/AcmbiVr8cA8dTcTyNwMBQ8iZVcc30MqQLPqfqmFPAc/Q==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
 
-  '@supabase/cli-windows-arm64@2.109.0':
-    resolution: {integrity: sha512-0ddCgWRGNl7mWTahqK4xc4GelvG+BSPOsB0R19edL7NFnuvEP4U5SK4C4+IRYAgFxLupnbyCLkztGC4EJOHD5g==}
+  '@supabase/cli-windows-arm64@3.7.0':
+    resolution: {integrity: sha512-dnA1m5PFvPlckkavkAdXdydHC3Zg9j9IDKki6AeoQsGzWeh8vhnNIwb/yov4w9dIF6ox7WxW+jzPqaRlIi5S/g==}
     cpu: [arm64]
     os: [win32]
 
-  '@supabase/cli-windows-x64@2.109.0':
-    resolution: {integrity: sha512-XEzFSZUfjsQaRL21ieXYP2layohPs/4PsHAF5J0Vst2TiRoN/kDjOmAtBgoUgCeD6M5G9vb8ZH9Y4VvSPpqcIA==}
+  '@supabase/cli-windows-x64@3.7.0':
+    resolution: {integrity: sha512-HAUJ0l5P071D7HbcqkjDkOiKFqDrclfEA5gXPSEehDgRvB85CVScq6NqsgiAytsU9Tqjx8BZeIMdHP63IepUAQ==}
     cpu: [x64]
     os: [win32]
 
@@ -2027,10 +2009,6 @@ packages:
       oxc-resolver:
         optional: true
 
-  eciesjs@0.5.0:
-    resolution: {integrity: sha512-s0J9SEVYAEPg7J63GFMApLYzPH9VNIQIyC6s15JpnqVc0TqcKWdbgFlnAweEBRyMmko2dcs2sfC83Hj4J43tuA==}
-    engines: {bun: '>=1', deno: '>=2.7.10', node: '>=16'}
-
   electron-to-chromium@1.5.385:
     resolution: {integrity: sha512-78sa/M08MNAYHQfjoWMvOlKQqZ0ElhSm/L5HNUc96VZ3b+KvDVnngFm8sYQy0XrhTRgAhggHr5abA7yTvRdo4Q==}
 
@@ -2186,9 +2164,6 @@ packages:
   is-unicode-supported@2.1.0:
     resolution: {integrity: sha512-mE00Gnza5EEB3Ds0HfMyllZzbBrmLOX3vfWoj9A9PEnTfratQ/BcaJOuMhnkhjXvb2+FkY3VuHqtAGpTPmglFQ==}
     engines: {node: '>=18'}
-
-  jose@6.2.3:
-    resolution: {integrity: sha512-YYVDInQKFJfR/xa3ojUTl8c2KoTwiL1R5Wg9YCydwH0x0B9grbzlg5HC7mMjCtUJjbQ/YnGEZIhI5tCgfTb4Hw==}
 
   js-tokens@10.0.0:
     resolution: {integrity: sha512-lM/UBzQmfJRo9ABXbPWemivdCW8V2G8FHaHdypQaIy523snUjog0W71ayWXTjiR+ixeMyVHN2XcpnTd/liPg/Q==}
@@ -2710,8 +2685,8 @@ packages:
     resolution: {integrity: sha512-yDPMNjp4WyfYBkHnjIRLfca1i6KMyGCtsVgoKe/z1+6vukgaENdgGBZt+ZmKPc4gavvEZ5OgHfHdrazhgNyG7w==}
     engines: {node: '>=12'}
 
-  supabase@2.109.0:
-    resolution: {integrity: sha512-ECT61HUnVMXCAX/1O4Dmj0ifUPCM4AonSYcd/degMGbJdAmgwdquht43cKDp9k1cE15uJKfILjZEQTOSw7Np/w==}
+  supabase@3.7.0:
+    resolution: {integrity: sha512-ozBS1J5jt6u3y6FnH49hTyXdtZanz/D22bDBBWlnix9MpUM2RHEcgS3xWEMvJYhh8PF5k2LdbJuN/9QqnoQt/g==}
     hasBin: true
 
   supports-color@8.1.1:
@@ -2985,7 +2960,7 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@angular/build@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(postcss@8.5.33)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@5.1.2(jsdom@31.3.0(@noble/hashes@1.8.0))(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2)))':
+  '@angular/build@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(postcss@8.5.33)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@5.1.2(jsdom@31.3.0)(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2)))':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@angular-devkit/architect': 0.2203.2(chokidar@6.0.0)
@@ -3025,7 +3000,7 @@ snapshots:
       '@oxc-parser/binding-wasm32-wasi': 0.158.0
       lmdb: 3.5.9
       postcss: 8.5.33
-      vitest: 5.1.2(jsdom@31.3.0(@noble/hashes@1.8.0))(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2))
+      vitest: 5.1.2(jsdom@31.3.0)(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2))
     transitivePeerDependencies:
       - '@types/node'
       - '@vitejs/devtools'
@@ -3222,10 +3197,6 @@ snapshots:
 
   '@bufbuild/protobuf@2.17.0': {}
 
-  '@ecies/ciphers@0.2.6(@noble/ciphers@1.3.0)':
-    dependencies:
-      '@noble/ciphers': 1.3.0
-
   '@emnapi/core@2.0.0-alpha.6':
     dependencies:
       '@emnapi/wasi-threads': 2.2.0
@@ -3331,9 +3302,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@exodus/bytes@1.16.0(@noble/hashes@1.8.0)':
-    optionalDependencies:
-      '@noble/hashes': 1.8.0
+  '@exodus/bytes@1.16.0': {}
 
   '@harperfast/extended-iterable@1.0.3':
     optional: true
@@ -3596,14 +3565,6 @@ snapshots:
       tslib: 2.9.1
     optionalDependencies:
       rxjs: 7.8.2
-
-  '@noble/ciphers@1.3.0': {}
-
-  '@noble/curves@1.9.7':
-    dependencies:
-      '@noble/hashes': 1.8.0
-
-  '@noble/hashes@1.8.0': {}
 
   '@oxc-parser/binding-android-arm-eabi@0.158.0':
     optional: true
@@ -3967,28 +3928,28 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  '@supabase/cli-darwin-arm64@2.109.0':
+  '@supabase/cli-darwin-arm64@3.7.0':
     optional: true
 
-  '@supabase/cli-darwin-x64@2.109.0':
+  '@supabase/cli-darwin-x64@3.7.0':
     optional: true
 
-  '@supabase/cli-linux-arm64-musl@2.109.0':
+  '@supabase/cli-linux-arm64-musl@3.7.0':
     optional: true
 
-  '@supabase/cli-linux-arm64@2.109.0':
+  '@supabase/cli-linux-arm64@3.7.0':
     optional: true
 
-  '@supabase/cli-linux-x64-musl@2.109.0':
+  '@supabase/cli-linux-x64-musl@3.7.0':
     optional: true
 
-  '@supabase/cli-linux-x64@2.109.0':
+  '@supabase/cli-linux-x64@3.7.0':
     optional: true
 
-  '@supabase/cli-windows-arm64@2.109.0':
+  '@supabase/cli-windows-arm64@3.7.0':
     optional: true
 
-  '@supabase/cli-windows-x64@2.109.0':
+  '@supabase/cli-windows-x64@3.7.0':
     optional: true
 
   '@supabase/functions-js@2.110.0':
@@ -4186,10 +4147,10 @@ snapshots:
 
   css-what@8.0.0: {}
 
-  data-urls@8.0.0(@noble/hashes@1.8.0):
+  data-urls@8.0.0:
     dependencies:
       whatwg-mimetype: 5.0.0
-      whatwg-url: 17.3.2(@noble/hashes@1.8.0)
+      whatwg-url: 17.3.2
     transitivePeerDependencies:
       - '@noble/hashes'
 
@@ -4222,13 +4183,6 @@ snapshots:
       domhandler: 6.0.1
 
   dts-resolver@3.0.0: {}
-
-  eciesjs@0.5.0:
-    dependencies:
-      '@ecies/ciphers': 0.2.6(@noble/ciphers@1.3.0)
-      '@noble/ciphers': 1.3.0
-      '@noble/curves': 1.9.7
-      '@noble/hashes': 1.8.0
 
   electron-to-chromium@1.5.385: {}
 
@@ -4320,9 +4274,9 @@ snapshots:
     dependencies:
       lru-cache: 11.6.3
 
-  html-encoding-sniffer@7.0.0(@noble/hashes@1.8.0):
+  html-encoding-sniffer@7.0.0:
     dependencies:
-      '@exodus/bytes': 1.16.0(@noble/hashes@1.8.0)
+      '@exodus/bytes': 1.16.0
     transitivePeerDependencies:
       - '@noble/hashes'
 
@@ -4377,19 +4331,17 @@ snapshots:
 
   is-unicode-supported@2.1.0: {}
 
-  jose@6.2.3: {}
-
   js-tokens@10.0.0: {}
 
-  jsdom@31.3.0(@noble/hashes@1.8.0):
+  jsdom@31.3.0:
     dependencies:
-      '@exodus/bytes': 1.16.0(@noble/hashes@1.8.0)
+      '@exodus/bytes': 1.16.0
       bcp-47: 3.0.1
       bcp-47-match: 3.0.0
       character-entities: 2.0.2
-      data-urls: 8.0.0(@noble/hashes@1.8.0)
+      data-urls: 8.0.0
       decimal.js: 10.6.0
-      html-encoding-sniffer: 7.0.0(@noble/hashes@1.8.0)
+      html-encoding-sniffer: 7.0.0
       is-potential-custom-element-name: 1.0.1
       lru-cache: 11.6.3
       parse5: 8.1.1
@@ -4400,7 +4352,7 @@ snapshots:
       w3c-xmlserializer: 6.0.0
       webidl-conversions: 8.0.1
       whatwg-mimetype: 5.0.0
-      whatwg-url: 17.3.2(@noble/hashes@1.8.0)
+      whatwg-url: 17.3.2
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - '@noble/hashes'
@@ -4917,19 +4869,16 @@ snapshots:
     dependencies:
       ansi-regex: 6.2.2
 
-  supabase@2.109.0:
-    dependencies:
-      eciesjs: 0.5.0
-      jose: 6.2.3
+  supabase@3.7.0:
     optionalDependencies:
-      '@supabase/cli-darwin-arm64': 2.109.0
-      '@supabase/cli-darwin-x64': 2.109.0
-      '@supabase/cli-linux-arm64': 2.109.0
-      '@supabase/cli-linux-arm64-musl': 2.109.0
-      '@supabase/cli-linux-x64': 2.109.0
-      '@supabase/cli-linux-x64-musl': 2.109.0
-      '@supabase/cli-windows-arm64': 2.109.0
-      '@supabase/cli-windows-x64': 2.109.0
+      '@supabase/cli-darwin-arm64': 3.7.0
+      '@supabase/cli-darwin-x64': 3.7.0
+      '@supabase/cli-linux-arm64': 3.7.0
+      '@supabase/cli-linux-arm64-musl': 3.7.0
+      '@supabase/cli-linux-x64': 3.7.0
+      '@supabase/cli-linux-x64-musl': 3.7.0
+      '@supabase/cli-windows-arm64': 3.7.0
+      '@supabase/cli-windows-x64': 3.7.0
 
   supports-color@8.1.1:
     dependencies:
@@ -4999,7 +4948,7 @@ snapshots:
       sass: 1.108.2
       sass-embedded: 1.108.2
 
-  vitest@5.1.2(jsdom@31.3.0(@noble/hashes@1.8.0))(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2)):
+  vitest@5.1.2(jsdom@31.3.0)(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2)):
     dependencies:
       '@types/chai': 5.2.3
       '@vitest/mocker': 5.1.2(vite@8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2))
@@ -5016,7 +4965,7 @@ snapshots:
       vite: 8.3.8(esbuild@0.28.2)(sass-embedded@1.108.2)(sass@1.108.2)
       why-is-node-running: 3.2.1
     optionalDependencies:
-      jsdom: 31.3.0(@noble/hashes@1.8.0)
+      jsdom: 31.3.0
     transitivePeerDependencies:
       - msw
 
@@ -5031,9 +4980,9 @@ snapshots:
 
   whatwg-mimetype@5.0.0: {}
 
-  whatwg-url@17.3.2(@noble/hashes@1.8.0):
+  whatwg-url@17.3.2:
     dependencies:
-      '@exodus/bytes': 1.16.0(@noble/hashes@1.8.0)
+      '@exodus/bytes': 1.16.0
       tr46: 7.0.0
       webidl-conversions: 8.0.1
     transitivePeerDependencies:
