@@ -15,8 +15,8 @@
     "db:login": "supabase login",
     "db:link": "supabase link",
     "db:new": "supabase migration new",
-    "db:push": "supabase db push",
-    "db:reset": "supabase db reset --linked",
+    "db:push": "supabase db push --remote",
+    "db:reset": "supabase db reset --remote",
     "fn:deploy": "supabase functions deploy backlog-api"
   },
   "private": true,
@@ -41,7 +41,7 @@
     "jsdom": "31.3.0",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
-    "supabase": "2.109.0",
+    "supabase": "3.7.0",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   }
